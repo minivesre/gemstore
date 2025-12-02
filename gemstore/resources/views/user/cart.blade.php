@@ -24,7 +24,7 @@
                     <thead>
                         <tr class="text-sm font-bold text-gray-700 border-b border-gray-300 uppercase">
                             <th class="py-3">📷</th>
-                            <th class="py-3">Judul Buku</th>
+                            <th class="py-3">Judul</th>
                             <th class="py-3">Harga</th>
                             <th class="py-3 text-center">Jumlah</th>
                             <th class="py-3 text-center">Subtotal</th>
@@ -112,7 +112,7 @@
             </div>
         @else
             <div class="text-center text-gray-700 text-lg font-medium mt-10">
-                🧺 Keranjangmu masih kosong, yuk tambahkan buku ke keranjang!
+                🧺 Keranjangmu masih kosong, yuk tambahkan produk ke keranjang!
             </div>
         @endif
     </div>

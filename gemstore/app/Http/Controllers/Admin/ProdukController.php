@@ -39,12 +39,16 @@ class ProdukController extends Controller
             'harga'       => 'required|numeric',
             'stock'       => 'required|integer|min:0',
             'deskripsi'   => 'nullable|string',
-            'foto'        => 'nullable|image|max:2048'
+            'foto'        => 'nullable|image|max:2048',
+            'game_link'   => 'nullable|string', // ⭐ FIELD BARU
         ]);
 
         if ($request->hasFile('foto')) {
             $data['foto'] = $request->file('foto')->store('produk', 'public');
         }
+
+        // ⭐ simpan link game
+        $data['game_link'] = $request->game_link;
 
         Produk::create($data);
 
@@ -67,7 +71,8 @@ class ProdukController extends Controller
             'harga'       => 'required|numeric',
             'stock'       => 'required|integer|min:0',
             'deskripsi'   => 'nullable|string',
-            'foto'        => 'nullable|image|max:2048'
+            'foto'        => 'nullable|image|max:2048',
+            'game_link'   => 'nullable|string|max:255', // ⭐ FIELD BARU
         ]);
 
         if ($request->hasFile('foto')) {
@@ -76,6 +81,9 @@ class ProdukController extends Controller
             }
             $data['foto'] = $request->file('foto')->store('produk', 'public');
         }
+
+        // ⭐ simpan link game
+        $data['game_link'] = $request->game_link;
 
         $produk->update($data);
 

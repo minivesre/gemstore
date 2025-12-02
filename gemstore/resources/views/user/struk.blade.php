@@ -76,7 +76,7 @@
 <body>
     <div class="container">
         <div class="header">
-            TOKO BUKU ARBOK
+            Reyn Gamestore
         </div>
         <div class="sub-header">
             📄 Struk Pembelian #{{ $transaksi->id }}
@@ -118,7 +118,7 @@
         </table>
 
         <div class="footer">
-            Terima kasih telah berbelanja di Toko Buku Arbok 📚
+            Terima kasih telah berbelanja di Toko Kami
         </div>
     </div>
 </body>

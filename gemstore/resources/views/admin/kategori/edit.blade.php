@@ -48,7 +48,7 @@
 </style>
 
 <div class="form-container">
-    <div class="form-title">Edit Kategori Buku</div>
+    <div class="form-title">Edit Kategori Game</div>
 
     <form action="{{ route('admin.kategori.update', $kategori->id) }}" method="POST" enctype="multipart/form-data">
         @csrf

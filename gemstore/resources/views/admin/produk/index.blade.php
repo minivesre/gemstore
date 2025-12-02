@@ -61,6 +61,7 @@
                             <th>Harga</th>
                             <th>Stock</th>
                             <th style="width: 15%;">Gambar</th>
+                            <th style="width: 15%;">Game Link</th> {{-- Tambahan kolom --}}
                             <th style="width: 20%;">Aksi</th>
                         </tr>
                     </thead>
@@ -89,6 +90,14 @@
                                     @endif
                                 </td>
                                 <td>
+                                    @if($produk->game_link)
+                                        <a href="{{ $produk->game_link }}" target="_blank" 
+                                           class="btn btn-success btn-sm">Buka Game</a>
+                                    @else
+                                        <span class="text-muted fst-italic">Tidak ada link</span>
+                                    @endif
+                                </td>
+                                <td>
                                     <a href="{{ route('admin.produk.edit', $produk->id) }}"
                                        class="btn btn-sm btn-success me-2">
                                        ✏️ Edit
@@ -111,7 +120,7 @@
                             </tr>
                         @empty
                             <tr>
-                                <td colspan="7" class="text-center py-5 text-muted">
+                                <td colspan="8" class="text-center py-5 text-muted">
                                     <i class="bi bi-box-seam" style="font-size: 1.5rem;"></i><br>
                                     Belum ada produk ditambahkan.
                                 </td>

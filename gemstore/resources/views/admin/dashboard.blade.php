@@ -15,14 +15,14 @@
         <a href="{{ route('admin.produk.index') }}"
            class="block bg-yellow-100 hover:bg-yellow-200 transition p-6 rounded-lg shadow-md">
             <h2 class="text-xl font-semibold mb-2">Produk</h2>
-            <p class="text-gray-700 text-sm">Kelola daftar buku dan stock produk yang tersedia di toko.</p>
+            <p class="text-gray-700 text-sm">Kelola daftar game dan stock produk yang tersedia di toko.</p>
         </a>
 
         {{-- Kategori --}}
         <a href="{{ route('admin.kategori.index') }}"
            class="block bg-pink-100 hover:bg-pink-200 transition p-6 rounded-lg shadow-md">
             <h2 class="text-xl font-semibold mb-2">Kategori</h2>
-            <p class="text-gray-700 text-sm">Atur kategori buku untuk kemudahan pencarian dan pengelompokan.</p>
+            <p class="text-gray-700 text-sm">Atur kategori game untuk kemudahan pencarian dan pengelompokan.</p>
         </a>
 
         {{-- Konfirmasi Transaksi --}}

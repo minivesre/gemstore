@@ -8,7 +8,7 @@
             Selamat Datang, {{ Auth::user()->name }}!
         </h1>
         <p class="text-gray-600 mt-2 text-lg">
-            Temukan buku favoritmu di toko buku kami.
+            Temukan game favoritmu di toko kami.
         </p>
     </div>
 
@@ -20,7 +20,7 @@
             <input type="text"
                    name="search"
                    value="{{ request('search') }}"
-                   placeholder="Cari buku..."
+                   placeholder="Cari..."
                    class="px-4 py-2 text-sm text-gray-900 placeholder-gray-400 focus:outline-none w-full rounded-l-xl" />
 
             {{-- 🌸 Tombol Cari — PINK BRIGHT --}}
@@ -33,7 +33,7 @@
     </div>
 
     {{-- Kategori --}}
-    <h2 class="text-2xl font-semibold text-gray-800 mb-4">Kategori Buku</h2>
+    <h2 class="text-2xl font-semibold text-gray-800 mb-4">Kategori</h2>
 
     <div class="flex flex-wrap gap-3 mb-10">
 
@@ -59,7 +59,7 @@
     </div>
 
     {{-- Produk --}}
-    <h2 class="text-2xl font-semibold text-gray-800 mb-6">🛍️ Daftar Buku</h2>
+    <h2 class="text-2xl font-semibold text-gray-800 mb-6">Daftar</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
         @forelse($produk as $item)
             @php
@@ -169,7 +169,7 @@
         html: `
             <p style="font-size:16px; color:#374151; margin-top:10px;">
                 {{ session('welcome') }} <br>
-                Selamat berbelanja dan temukan buku favoritmu!
+                Selamat berbelanja dan temukan permainan favoritmu!
             </p>
         `,
         background: '#fefce8',

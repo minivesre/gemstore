@@ -63,8 +63,8 @@
                 {{-- Info Transfer --}}
                 <div class="bg-gray-100 p-4 rounded-lg border border-gray-200">
                     <p class="text-sm font-semibold">Silakan transfer ke nomor berikut:</p>
-                    <p class="text-lg font-bold text-green-700 mt-1">0888 9618 054</p>
-                    <p class="text-sm text-gray-600">Atas nama: Admin Toko Buku</p>
+                    <p class="text-lg font-bold text-green-700 mt-1">0895 0285 7708</p>
+                    <p class="text-sm text-gray-600">Atas nama: Admin</p>
                 </div>
 
                 {{-- Tombol --}}

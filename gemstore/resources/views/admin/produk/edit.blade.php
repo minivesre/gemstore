@@ -47,6 +47,11 @@
             <input type="file" name="foto" class="form-control">
         </div>
 
+        <div class="mb-3">
+            <label class="form-label">Game Link</label>
+            <input type="text" name="game_link" value="{{ $produk->game_link }}" class="form-control">
+        </div>
+
         <button type="submit" class="btn btn-primary">Update</button>
         <a href="{{ route('admin.produk.index') }}" class="btn btn-secondary">Batal</a>
     </form>

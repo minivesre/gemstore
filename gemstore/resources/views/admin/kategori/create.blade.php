@@ -7,7 +7,7 @@
 
             <div class="card shadow-lg rounded-lg border-0">
                 <div class="card-header bg-dark text-white">
-                    <h4 class="mb-0">Tambah Kategori Buku</h4>
+                    <h4 class="mb-0">Tambah Kategori Game</h4>
                 </div>
 
                 <div class="card-body bg-light">

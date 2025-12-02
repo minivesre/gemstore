@@ -6,9 +6,9 @@
 
 <div class="container py-5">
     <div class="mb-4 p-4 rounded" style="background-color: #14532d;">
-        <h2 class="fw-bold text-white mb-2">📚 Daftar Kategori Buku</h2>
+        <h2 class="fw-bold text-white mb-2">Daftar Kategori Game</h2>
         <p class="text-white mb-0">
-            Berikut adalah daftar kategori buku yang tersedia di sistem. 
+            Berikut adalah daftar kategori game yang tersedia di sistem. 
             Anda dapat menambahkan, mengedit, atau menghapus kategori sesuai kebutuhan.
         </p>
     </div>

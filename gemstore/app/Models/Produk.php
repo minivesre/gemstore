@@ -12,7 +12,7 @@ class Produk extends Model
     protected $table = 'produk';
 
 
-    protected $fillable = ['kategori_id', 'nama', 'harga', 'deskripsi', 'foto', 'stock'];
+    protected $fillable = ['kategori_id', 'nama', 'harga', 'deskripsi', 'foto', 'stock', 'game_link'];
 
     public function kategori()
     {

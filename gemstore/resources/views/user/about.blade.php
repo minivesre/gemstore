@@ -8,7 +8,7 @@
     }
     .fade-in { animation: fadeIn 0.8s ease-in-out forwards; }
 
-    /* Card Buku */
+    /* Card */
     .product-card {
         background: white;
         border-radius: 12px;
@@ -45,14 +45,13 @@
 <div class="max-w-6xl mx-auto p-10 fade-in">
 
     {{-- Header --}}
-    <h1 class="text-4xl font-bold mb-6 text-center">Tentang Website Perpustakaan</h1>
+    <h1 class="text-4xl font-bold mb-6 text-center">Tentang Website Kami</h1>
     <p class="text-lg mb-10 leading-relaxed text-center max-w-3xl mx-auto">
-        Website ini adalah platform <strong>Perpustakaan Digital</strong> yang dirancang untuk mendukung literasi modern. 
-        Tersedia fitur lengkap mulai dari pencarian, kategori, keranjang peminjaman, hingga riwayat transaksi.
+        Toko game kami menyediakan berbagai koleksi game seru dan berkualitas untuk semua gamer. Nikmati pengalaman bermain yang mudah, menyenangkan, dan selalu up-to-date
     </p>
 
-    {{-- Buku Pilihan --}}
-    <h2 class="text-2xl font-semibold mb-6 text-center">📚 Buku Pilihan</h2>
+    {{-- Baris Pilihan --}}
+    <h2 class="text-2xl font-semibold mb-6 text-center">Pilihan dari kami</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         @foreach($bukuRandom as $produk)
         <div class="product-card">
@@ -85,7 +84,7 @@
         @php
             $reviews = [
                 ["nama" => "Rina", "teks" => "Website ini sangat membantu saya mencari referensi kuliah!"],
-                ["nama" => "Budi", "teks" => "Koleksinya lengkap dan mudah dipinjam, recommended 👍"],
+                ["nama" => "Budi", "teks" => "Mudah dicari dan dibeli, recommended banget 👍"],
                 ["nama" => "Dewi", "teks" => "UI nya keren, serasa pakai aplikasi modern."],
             ];
         @endphp

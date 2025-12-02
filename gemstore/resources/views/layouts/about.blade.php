@@ -6,12 +6,12 @@
     <div class="text-center mb-12">
         <h1 class="text-4xl font-bold mb-3 text-gray-800">Tentang Kami</h1>
         <p class="text-gray-600 max-w-2xl mx-auto">
-            Perpustakaan digital kami menyediakan berbagai koleksi buku berkualitas untuk mendukung literasi dan pengetahuan masyarakat. Nikmati pengalaman membaca yang mudah dan menyenangkan!
+            Toko game kami menyediakan berbagai koleksi game seru dan berkualitas untuk semua gamer. Nikmati pengalaman bermain yang mudah, menyenangkan, dan selalu up-to-date!
         </p>
     </div>
 
-    {{-- Buku Pilihan --}}
-    <h2 class="text-2xl font-semibold text-gray-800 mb-6 text-center">📚 Buku Pilihan Kami</h2>
+    {{-- Pilihan --}}
+    <h2 class="text-2xl font-semibold text-gray-800 mb-6 text-center">Produk Pilihan Kami</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
         @foreach($bukuRandom as $buku)
         <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 duration-300">
@@ -46,9 +46,10 @@
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         @php
             $reviews = [
-                ["nama" => "Rina", "teks" => "Website ini sangat membantu saya mencari referensi kuliah!"],
-                ["nama" => "Budi", "teks" => "Koleksinya lengkap dan mudah dipinjam, recommended 👍"],
-                ["nama" => "Dewi", "teks" => "UI nya keren, serasa pakai aplikasi modern."],
+               ["nama" => "Rina", "teks" => "Game-nya lengkap dan selalu update, bikin betah main berjam-jam!"],
+               ["nama" => "Budi", "teks" => "Mudah dicari dan dibeli, recommended banget 👍"],
+               ["nama" => "Dewi", "teks" => "UI-nya keren, browsing game serasa pakai aplikasi premium."]
+
             ];
         @endphp
         @foreach($reviews as $review)

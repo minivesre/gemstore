@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Laravel Bookstore</title>
+    <title>Reyn Gamestore</title>
 
     <!-- Fonts -->
     <link href="https://fonts.bunny.net/css?family=Nunito:400,600,700" rel="stylesheet" />
@@ -66,7 +66,7 @@
     <nav class="navbar navbar-expand-md shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold" href="{{ url('/') }}">
-                <span style="color:#4f46e5;">Laravel</span> Bookstore
+                <span style="color:#4f46e5;">Laravel</span> Gamestore
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
@@ -96,8 +96,8 @@
     </nav>
 
     <div class="hero">
-        <h1 class="display-4 fw-bold">Selamat Datang di Laravel Bookstore</h1>
-        <p class="lead mt-3 mb-4">Temukan dan beli buku favoritmu dengan mudah.</p>
+        <h1 class="display-4 fw-bold">Selamat Datang di Reyn Gametore</h1>
+        <p class="lead mt-3 mb-4">Temukan dan beli permainan favoritmu dengan mudah.</p>
 
         @guest
             <div class="d-flex justify-content-center gap-3">

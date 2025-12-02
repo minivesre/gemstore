@@ -11,10 +11,12 @@
             @elseif($trx->status === 'selesai') border-green-400 
             @else border-gray-300 @endif">
 
-            <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+            <div class="flex flex-col md:flex-row md:justify-between md:items-start">
+                {{-- Informasi transaksi --}}
                 <div class="mb-4 md:mb-0">
                     <p class="text-xl font-bold text-gray-800 mb-1">🧾 Invoice #{{ $trx->id }}</p>
                     <p class="text-sm text-gray-500">🕒 Tanggal: {{ $trx->created_at->format('d M Y, H:i') }}</p>
+
                     <p class="mt-2">
                         <span class="font-medium text-gray-600">Status:</span>
                         <span class="inline-flex items-center gap-1 px-3 py-1 text-sm rounded-full font-semibold
@@ -29,14 +31,29 @@
                             {{ ucfirst($trx->status) }}
                         </span>
                     </p>
+
+                    {{-- Tombol Mainkan Game --}}
+                    @foreach($trx->items as $item)
+                        @if($item->produk->game_link)
+                            <div class="mt-3">
+                                <a href="{{ $item->produk->game_link }}" target="_blank"
+                                   class="inline-flex items-center bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition">
+                                    🎮 Mainkan {{ $item->produk->nama }}
+                                </a>
+                            </div>
+                        @endif
+                    @endforeach
                 </div>
 
-                <div class="flex gap-3">
+                {{-- Tombol aksi --}}
+                <div class="flex flex-col md:flex-row md:gap-3 mt-4 md:mt-0">
+                    {{-- Lihat Struk --}}
                     <a href="{{ route('user.struk', $trx->id) }}"
-                        class="inline-flex items-center bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition">
+                       class="inline-flex items-center bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition mb-2 md:mb-0">
                         📄 Lihat Struk
                     </a>
 
+                    {{-- Terima barang (status dikirim) --}}
                     @if ($trx->status === 'dikirim')
                         <form method="POST" action="{{ route('user.transactions.selesai', $trx->id) }}">
                             @csrf
@@ -51,7 +68,7 @@
         </div>
     @empty
         <div class="text-center mt-20">
-            <p class="text-white text-lg">🚫 Belum ada transaksi yang tercatat.</p>
+            <p class="text-gray-500 text-lg">🚫 Belum ada transaksi yang tercatat.</p>
         </div>
     @endforelse
 </div>
